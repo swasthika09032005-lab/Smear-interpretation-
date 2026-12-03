@@ -1,0 +1,13 @@
+# TEMPLATE: update class names and paths to match expert-reviewed labels.
+path: ./dataset
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: rbc
+  1: neutrophil
+  2: lymphocyte
+  3: monocyte
+  4: eosinophil
+  5: basophil
+  6: platelet

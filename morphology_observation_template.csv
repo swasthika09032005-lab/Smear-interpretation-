@@ -1,0 +1,2 @@
+image_id,image_category,cell_or_feature,observed_feature,annotator,review_status,notes
+TEACH_001,Peripheral smear,RBC,Replace with expert-verified label,Student,Pending,Example row only

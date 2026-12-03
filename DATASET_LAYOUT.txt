@@ -1,0 +1,1 @@
+Required structure: dataset/images/{train,val,test}/ and dataset/labels/{train,val,test}/. Each image needs a matching YOLO .txt file. Each row: class_id x_center y_center width height, normalized 0–1. Labels must be checked by a competent hematology annotator. Split by patient/slide to avoid near-duplicate leakage.

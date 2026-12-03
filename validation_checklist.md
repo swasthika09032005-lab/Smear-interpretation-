@@ -1,0 +1,13 @@
+# Student project validation checklist
+- [ ] Dataset source/licence recorded.
+- [ ] Cell class definitions and annotation protocol written.
+- [ ] Annotations reviewed by qualified hematology professional.
+- [ ] Train/validation/test split by patient or slide.
+- [ ] Independent locked test set.
+- [ ] Per-class precision, recall and confusion matrix reported.
+- [ ] False positives and false negatives reviewed.
+- [ ] Tested across stain, microscope, magnification and image-quality differences.
+- [ ] UI distinguishes predictions from verified observations.
+- [ ] No patient identifiers uploaded to public services.
+- [ ] No diagnosis/treatment claims.
+- [ ] Limitations and educational-only purpose visible.
